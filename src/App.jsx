@@ -2,6 +2,7 @@ import "./App.css";
 import { Header, MainContent, ProductSection, Footer, FAQ } from "./components/webSections";
 
 
+
 function App() {
   return (
     <div>
